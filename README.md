@@ -7,7 +7,7 @@
 
 <div align="center">
   
-### 🧠 Building Intelligence, One Model at a Time
+ 🧠 Building Intelligence, One Model at a Time
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=AI%2FML+Engineer+%26+Full-Stack+Developer;NLP+%7C+Computer+Vision+%7C+Cloud+Native;Optimizing+Models+for+Production;Building+Scalable+AI+Systems)](https://git.io/typing-svg)
 
@@ -17,7 +17,7 @@
 
 <img align="right" alt="AI Coding" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
 
-### 👨‍💻 About Me
+👨‍💻 About Me
 
 🎓 Final-year **AI student** at FAST-NUCES  
 🔬 Specialized in **NLP**, **Computer Vision**, and **Cloud-Native AI**  
